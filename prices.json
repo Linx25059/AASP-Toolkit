@@ -1,0 +1,502 @@
+{
+  "lastSynced": "v0.1.0 基準庫 (可由 GitHub Actions 每日自動更新)",
+  "items": [
+    {
+      "id": "pr-ip-duo",
+      "category": "iphone",
+      "name": "iPhone Duo",
+      "spec": "A20 Pro · 7.6 吋可摺疊螢幕",
+      "startPrice": 74900,
+      "variants": [
+        {
+          "label": "標準起售價",
+          "price": "NT$74,900 起"
+        }
+      ],
+      "url": "https://www.apple.com/tw/shop/buy-iphone",
+      "matchKeyword": "iPhone Duo"
+    },
+    {
+      "id": "pr-ip-18pm",
+      "category": "iphone",
+      "name": "iPhone 18 Pro Max",
+      "spec": "A20 Pro · 6.9 吋超 Retina XDR",
+      "startPrice": 49900,
+      "variants": [
+        {
+          "label": "256GB",
+          "price": "NT$49,900"
+        },
+        {
+          "label": "512GB",
+          "price": "NT$56,900"
+        },
+        {
+          "label": "1TB",
+          "price": "NT$71,900"
+        }
+      ],
+      "url": "https://www.apple.com/tw/shop/buy-iphone/iphone-18-pro",
+      "matchKeyword": "iPhone 18 Pro Max"
+    },
+    {
+      "id": "pr-ip-18p",
+      "category": "iphone",
+      "name": "iPhone 18 Pro",
+      "spec": "A20 Pro · 6.3 吋超 Retina XDR",
+      "startPrice": 44900,
+      "variants": [
+        {
+          "label": "256GB",
+          "price": "NT$44,900"
+        },
+        {
+          "label": "512GB",
+          "price": "NT$51,900"
+        },
+        {
+          "label": "1TB",
+          "price": "NT$66,900"
+        },
+        {
+          "label": "2TB",
+          "price": "NT$88,900"
+        }
+      ],
+      "url": "https://www.apple.com/tw/shop/buy-iphone/iphone-18-pro",
+      "matchKeyword": "iPhone 18 Pro"
+    },
+    {
+      "id": "pr-ip-air",
+      "category": "iphone",
+      "name": "iPhone Air",
+      "spec": "A19 · 6.5 吋超薄鈦金屬邊框",
+      "startPrice": 39900,
+      "variants": [
+        {
+          "label": "256GB",
+          "price": "NT$39,900"
+        },
+        {
+          "label": "512GB",
+          "price": "NT$46,900"
+        },
+        {
+          "label": "1TB",
+          "price": "NT$61,900"
+        }
+      ],
+      "url": "https://www.apple.com/tw/shop/buy-iphone",
+      "matchKeyword": "iPhone Air"
+    },
+    {
+      "id": "pr-ip-17",
+      "category": "iphone",
+      "name": "iPhone 17",
+      "spec": "A19 · Apple Intelligence",
+      "startPrice": 32900,
+      "variants": [
+        {
+          "label": "256GB",
+          "price": "NT$32,900"
+        },
+        {
+          "label": "512GB",
+          "price": "NT$39,900"
+        }
+      ],
+      "url": "https://www.apple.com/tw/shop/buy-iphone",
+      "matchKeyword": "iPhone 17"
+    },
+    {
+      "id": "pr-ip-17e",
+      "category": "iphone",
+      "name": "iPhone 17e",
+      "spec": "A19 · 入門款 Apple Intelligence",
+      "startPrice": 25900,
+      "variants": [
+        {
+          "label": "256GB",
+          "price": "NT$25,900"
+        },
+        {
+          "label": "512GB",
+          "price": "NT$32,900"
+        }
+      ],
+      "url": "https://www.apple.com/tw/shop/buy-iphone",
+      "matchKeyword": "iPhone 17e"
+    },
+    {
+      "id": "pr-ip-16",
+      "category": "iphone",
+      "name": "iPhone 16",
+      "spec": "A18 · 6.1 吋",
+      "startPrice": 29900,
+      "variants": [
+        {
+          "label": "128GB",
+          "price": "NT$29,900"
+        }
+      ],
+      "url": "https://www.apple.com/tw/shop/buy-iphone",
+      "matchKeyword": "iPhone 16"
+    },
+    {
+      "id": "pr-ipad-pro",
+      "category": "ipad",
+      "name": "iPad Pro (M5)",
+      "spec": "Apple M5 · 11 吋 / 13 吋 OLED",
+      "startPrice": 39900,
+      "variants": [
+        {
+          "label": "11 吋 Wi-Fi 起",
+          "price": "NT$39,900"
+        }
+      ],
+      "url": "https://www.apple.com/tw/shop/buy-ipad/ipad-pro",
+      "matchKeyword": "iPad Pro"
+    },
+    {
+      "id": "pr-ipad-air",
+      "category": "ipad",
+      "name": "iPad Air (M4)",
+      "spec": "Apple M4 · 11 吋 / 13 吋 Liquid Retina",
+      "startPrice": 24900,
+      "variants": [
+        {
+          "label": "11 吋 Wi-Fi (128GB)",
+          "price": "NT$24,900"
+        }
+      ],
+      "url": "https://www.apple.com/tw/shop/buy-ipad/ipad-air",
+      "matchKeyword": "iPad Air"
+    },
+    {
+      "id": "pr-ipad-mini8",
+      "category": "ipad",
+      "name": "iPad mini (A20 Pro)",
+      "spec": "A20 Pro · 8.3 吋 · 支援 Apple Pencil Pro",
+      "startPrice": 22900,
+      "variants": [
+        {
+          "label": "Wi-Fi 起",
+          "price": "NT$22,900"
+        },
+        {
+          "label": "Wi-Fi + 行動網路起",
+          "price": "NT$27,900"
+        }
+      ],
+      "url": "https://www.apple.com/tw/shop/buy-ipad/ipad-mini",
+      "matchKeyword": "iPad mini"
+    },
+    {
+      "id": "pr-ipad-a16",
+      "category": "ipad",
+      "name": "iPad (A16, 第 11 代)",
+      "spec": "A16 晶片 · 11 吋 · 128GB 起",
+      "startPrice": 14900,
+      "variants": [
+        {
+          "label": "128GB Wi-Fi",
+          "price": "NT$14,900"
+        },
+        {
+          "label": "128GB Wi-Fi + 行動網路",
+          "price": "NT$19,900"
+        }
+      ],
+      "url": "https://www.apple.com/tw/shop/buy-ipad/ipad",
+      "matchKeyword": "iPad"
+    },
+    {
+      "id": "pr-mac-neo",
+      "category": "mac",
+      "name": "MacBook Neo (13 吋)",
+      "spec": "A18 Pro · 8GB / 256GB 起",
+      "startPrice": 22900,
+      "variants": [
+        {
+          "label": "13 吋入門款起",
+          "price": "NT$22,900"
+        }
+      ],
+      "url": "https://www.apple.com/tw/shop/buy-mac",
+      "matchKeyword": "MacBook Neo"
+    },
+    {
+      "id": "pr-mba-13",
+      "category": "mac",
+      "name": "MacBook Air 13 吋 (M5)",
+      "spec": "Apple M5 · 最長 18 小時續航",
+      "startPrice": 42900,
+      "variants": [
+        {
+          "label": "13 吋標準配置起",
+          "price": "NT$42,900"
+        }
+      ],
+      "url": "https://www.apple.com/tw/shop/buy-mac/macbook-air",
+      "matchKeyword": "MacBook Air"
+    },
+    {
+      "id": "pr-mba-15",
+      "category": "mac",
+      "name": "MacBook Air 15 吋 (M5)",
+      "spec": "Apple M5 · 15.3 吋 Liquid Retina",
+      "startPrice": 49900,
+      "variants": [
+        {
+          "label": "15 吋標準配置起",
+          "price": "NT$49,900"
+        }
+      ],
+      "url": "https://www.apple.com/tw/shop/buy-mac/macbook-air",
+      "matchKeyword": "MacBook Air 15"
+    },
+    {
+      "id": "pr-mbp-14",
+      "category": "mac",
+      "name": "MacBook Pro 14 吋 (M6)",
+      "spec": "Apple M6 · Liquid Retina XDR",
+      "startPrice": 64900,
+      "variants": [
+        {
+          "label": "一般官網價起",
+          "price": "NT$64,900"
+        },
+        {
+          "label": "教育優惠價起",
+          "price": "NT$61,900"
+        }
+      ],
+      "url": "https://www.apple.com/tw/shop/buy-mac/macbook-pro",
+      "matchKeyword": "MacBook Pro"
+    },
+    {
+      "id": "pr-imac-m6",
+      "category": "mac",
+      "name": "iMac 24 吋 (M6)",
+      "spec": "Apple M6 · 4.5K Retina 顯示器",
+      "startPrice": 49900,
+      "variants": [
+        {
+          "label": "10 核心 GPU 版起",
+          "price": "NT$49,900"
+        },
+        {
+          "label": "12 核心 GPU 版起",
+          "price": "NT$57,900"
+        }
+      ],
+      "url": "https://www.apple.com/tw/shop/buy-mac/imac",
+      "matchKeyword": "iMac"
+    },
+    {
+      "id": "pr-mac-mini",
+      "category": "mac",
+      "name": "Mac mini (M6)",
+      "spec": "Apple M6 · 精巧桌機",
+      "startPrice": 29900,
+      "variants": [
+        {
+          "label": "標準配置起",
+          "price": "NT$29,900"
+        }
+      ],
+      "url": "https://www.apple.com/tw/shop/buy-mac/mac-mini",
+      "matchKeyword": "Mac mini"
+    },
+    {
+      "id": "pr-aw-s12",
+      "category": "watch",
+      "name": "Apple Watch Series 12",
+      "spec": "S12 SiP · 42mm / 46mm",
+      "startPrice": 13900,
+      "variants": [
+        {
+          "label": "42mm GPS 鋁金屬起",
+          "price": "NT$13,900"
+        },
+        {
+          "label": "42mm / 46mm LTE 鈦金屬起",
+          "price": "NT$26,400"
+        }
+      ],
+      "url": "https://www.apple.com/tw/shop/buy-watch/apple-watch",
+      "matchKeyword": "Apple Watch Series 12"
+    },
+    {
+      "id": "pr-aw-se3",
+      "category": "watch",
+      "name": "Apple Watch SE (第 3 代)",
+      "spec": "S10 SiP · 40mm / 44mm",
+      "startPrice": 7900,
+      "variants": [
+        {
+          "label": "40mm GPS 起",
+          "price": "NT$7,900"
+        },
+        {
+          "label": "44mm GPS 起",
+          "price": "NT$8,900"
+        }
+      ],
+      "url": "https://www.apple.com/tw/shop/buy-watch/apple-watch-se",
+      "matchKeyword": "Apple Watch SE"
+    },
+    {
+      "id": "pr-aw-u4",
+      "category": "watch",
+      "name": "Apple Watch Ultra 4",
+      "spec": "S12 SiP · 49mm 鈦金屬",
+      "startPrice": 25900,
+      "variants": [
+        {
+          "label": "GPS + 行動網路起",
+          "price": "NT$25,900"
+        }
+      ],
+      "url": "https://www.apple.com/tw/shop/buy-watch/apple-watch-ultra",
+      "matchKeyword": "Apple Watch Ultra"
+    },
+    {
+      "id": "pr-acc-ppro",
+      "category": "accessories",
+      "name": "Apple Pencil Pro",
+      "spec": "支援雙指按壓、側轉、觸覺回饋與尋找",
+      "startPrice": 4390,
+      "variants": [
+        {
+          "label": "官網原價",
+          "price": "NT$4,390"
+        },
+        {
+          "label": "教育優惠價",
+          "price": "NT$4,000"
+        }
+      ],
+      "url": "https://www.apple.com/tw/shop/select-apple-pencil",
+      "matchKeyword": "Apple Pencil Pro"
+    },
+    {
+      "id": "pr-acc-p2",
+      "category": "accessories",
+      "name": "Apple Pencil (第 2 代)",
+      "spec": "磁吸無線配對與充電",
+      "startPrice": 4390,
+      "variants": [
+        {
+          "label": "官網原價",
+          "price": "NT$4,390"
+        },
+        {
+          "label": "教育優惠價",
+          "price": "NT$4,000"
+        }
+      ],
+      "url": "https://www.apple.com/tw/apple-pencil/",
+      "matchKeyword": "第 2 代"
+    },
+    {
+      "id": "pr-acc-p1",
+      "category": "accessories",
+      "name": "Apple Pencil (第 1 代)",
+      "spec": "Lightning 接頭 (含 USB-C 轉接器)",
+      "startPrice": 3290,
+      "variants": [
+        {
+          "label": "官網原價",
+          "price": "NT$3,290"
+        },
+        {
+          "label": "教育優惠價",
+          "price": "NT$2,920"
+        }
+      ],
+      "url": "https://www.apple.com/tw/apple-pencil/",
+      "matchKeyword": "第 1 代"
+    },
+    {
+      "id": "pr-acc-pusbc",
+      "category": "accessories",
+      "name": "Apple Pencil (USB-C)",
+      "spec": "滑動式 USB-C 充電與配對",
+      "startPrice": 2690,
+      "variants": [
+        {
+          "label": "官網原價",
+          "price": "NT$2,690"
+        },
+        {
+          "label": "教育優惠價",
+          "price": "NT$2,340"
+        }
+      ],
+      "url": "https://www.apple.com/tw/apple-pencil/",
+      "matchKeyword": "USB-C"
+    },
+    {
+      "id": "pr-acc-ap5",
+      "category": "accessories",
+      "name": "AirPods 5",
+      "spec": "無線耳機",
+      "startPrice": 5190,
+      "variants": [
+        {
+          "label": "標準版起",
+          "price": "NT$5,190"
+        }
+      ],
+      "url": "https://www.apple.com/tw/airpods/",
+      "matchKeyword": "AirPods 5"
+    },
+    {
+      "id": "pr-acc-app3",
+      "category": "accessories",
+      "name": "AirPods Pro 3",
+      "spec": "MagSafe 充電盒 (USB-C) · 主動式降噪",
+      "startPrice": 7490,
+      "variants": [
+        {
+          "label": "官網售價",
+          "price": "NT$7,490"
+        }
+      ],
+      "url": "https://www.apple.com/tw/airpods/",
+      "matchKeyword": "AirPods Pro 3"
+    },
+    {
+      "id": "pr-acc-hpmini2",
+      "category": "accessories",
+      "name": "HomePod mini 2",
+      "spec": "智慧揚聲器",
+      "startPrice": 4790,
+      "variants": [
+        {
+          "label": "官網售價",
+          "price": "NT$4,790"
+        }
+      ],
+      "url": "https://www.apple.com/tw/homepod-mini/",
+      "matchKeyword": "HomePod mini"
+    },
+    {
+      "id": "pr-acc-atv4",
+      "category": "accessories",
+      "name": "Apple TV 4K (第 4 代)",
+      "spec": "家庭影音串流盒",
+      "startPrice": 9900,
+      "variants": [
+        {
+          "label": "官網起售價",
+          "price": "NT$9,900"
+        }
+      ],
+      "url": "https://www.apple.com/tw/apple-tv-4k/",
+      "matchKeyword": "Apple TV 4K"
+    }
+  ],
+  "version": "0.1.0"
+}
