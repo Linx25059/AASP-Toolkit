@@ -1,4 +1,4 @@
-# Apple Service Vault — 原廠零件保固與相容性對照系統
+# Apple Service Vault 
 
 專為 Apple 裝置維修與門市諮詢打造的純前端速查工具，整合日期換算、90 天零件保固推算、OS 與 Apple Pencil 相容性查詢，以及台灣官網新品售價與規格比較。
 
